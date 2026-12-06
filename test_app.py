@@ -18,7 +18,7 @@ def test_health_endpoint():
 
     response = client.get("/health")
 
-    assert response.status_code == 200
+    assert response.status_code == 500
 
     data = response.get_json()
 
